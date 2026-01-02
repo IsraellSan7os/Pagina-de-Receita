@@ -1,3 +1,25 @@
-img{
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-image: url(../assets/img/Página\ de\ receita.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+#page {
+    width: 800px;
+    padding: 24px;
+    background-color: #F0E8C2;
+    margin-block: 48px 100px;
+    margin-inline: auto;
+}
+
+
+img {
     border-radius: 16px;
 }
